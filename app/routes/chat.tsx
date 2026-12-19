@@ -212,7 +212,7 @@ function Bubble({ role, text, runId }: { role: Message["role"]; text: string; ru
         <AgentText text={text} />
       </div>
       {runId && (
-        // lookfor Inbox'taki gibi: her AI mesajında bir rozet, tıklayınca o cevabın trace'i.
+        // Her AI mesajında bir rozet, tıklayınca o cevabın trace'i.
         <div className="flex items-center gap-2 text-xs text-gray-500">
           <span className="rounded-full bg-violet-50 px-2 py-0.5 font-medium text-violet-700">✦ AI generated</span>
           <Link to={`/traces/${runId}`} className="font-medium text-violet-700 hover:underline">

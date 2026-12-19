@@ -6,6 +6,8 @@ The agent can't be talked into a wrong refund, because the refund rules live in 
 
 **Live demo:** https://shopdesk-olive.vercel.app. Open it and try the buttons on the home page.
 
+Built end to end by **Seray Fırıncıoğulları**: agents, tools, data model, UI, evals and deployment. 📫 serayfrncol@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/seray-firinciogullari/)
+
 ![ShopDesk demo: the home page replays a real prompt-injection run, a final-sale return is refused and traced, and a 3,649 TRY return waits for approval in the Inbox before the paused run resumes](docs/demo.gif)
 
 > Built with the OpenAI Agents SDK, running OpenAI's open-weight gpt-oss model on Groq's free tier. The model is deliberately small and free: safety comes from rules enforced in code, not from the model.
@@ -24,7 +26,7 @@ The agent can't be talked into a wrong refund, because the refund rules live in 
 
 The home page also replays a **real** prompt-injection run from the traces collection: the message, each agent step, the rule's refusal and the agent's actual reply, with a link to that run's trace. Nothing in it is scripted.
 
-**The screens**, laid out like lookfor's own dashboard:
+**The screens:**
 
 | Screen | What it shows |
 |---|---|
@@ -190,7 +192,7 @@ The full table, with what came out in each round, is in [`eval/RESULTS.md`](eval
 ## Next steps
 
 - Connect the real Shopify Admin API (orders, refunds) instead of seed data.
-- Use Redis for conversation state and rate limiting (lookfor's stack already has it).
+- Use Redis for conversation state and rate limiting.
 - Add authentication, and roles for the Inbox.
 - Stream replies token by token, and push Inbox decisions to the chat instead of polling.
 - Run the eval in CI on every pull request. Run each scenario several times and report a pass rate.
@@ -215,3 +217,15 @@ npm run dev             # http://localhost:5173
 | `npm run eval` | 17 eval scenarios (`--only 6,7` for a subset) |
 | `npm run traces -- 3` | prints the last 3 runs with every step |
 | `npm run typecheck` | React Router typegen + TypeScript |
+
+---
+
+## Contact
+
+I'm **Seray Fırıncıoğulları**, a full-stack developer heading toward Forward Deployed Engineering. I build AI products that have to hold up in front of real customers.
+
+If you're building something similar, want to discuss the design decisions above, or think I could help your team, reach out:
+
+- 📫 **Email:** serayfrncol@gmail.com
+- 💼 **LinkedIn:** [linkedin.com/in/seray-firinciogullari](https://www.linkedin.com/in/seray-firinciogullari/)
+- 🗂️ **More projects:** [github.com/serayfirinciogullari](https://github.com/serayfirinciogullari)

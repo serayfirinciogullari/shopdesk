@@ -5,7 +5,7 @@
  * ve adımları (`spans`) içinde dizi olarak duruyor; PostgreSQL'de bunu bir `traces`
  * tablosu + bir `spans` tablosu ve JOIN ile yapardık, burada tek okuma yetiyor.
  *
- * Düzen lookfor'un trace inspector'ı gibi: en üstte karar (ne oldu?), solda adım listesi
+ * Düzen: en üstte karar (ne oldu?), solda adım listesi
  * ve süre çubukları, sağda seçilen adımın ayrıntısı. Seçili adım URL'de (`?step=6`),
  * yani link paylaşılınca aynı adım açılır.
  */

@@ -1,5 +1,5 @@
 /**
- * /tests: eval sonuçları ve turların geçmişi (lookfor panelindeki Optimize → Tests gibi).
+ * /tests: eval sonuçları ve turların geçmişi.
  *
  * Canlı demoda eval çalıştırılmaz (model kotası). Sayfa son kaydedilmiş sonucu okur:
  *   eval/results.json  son turun senaryo bazında sonuçları (npm run eval yazar)

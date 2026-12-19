@@ -2,7 +2,7 @@
  * /inbox: temsilci ekranı. Ajanın insana bıraktığı işler (escalation ve
  * onay bekleyen iadeler) burada; temsilci Onayla / Reddet ile karar verir.
  *
- * Düzen lookfor'un Unified Inbox'ı gibi üç bölme: solda kuyruk, ortada sohbet, sağda
+ * Düzen üç bölme: solda kuyruk, ortada sohbet, sağda
  * sipariş ve "kod neyi kontrol etti?". Seçili ticket ve kuyruk URL'de (`?q=open&t=…`).
  *
  * loader ≈ GET /inbox, action ≈ POST /inbox (Express'teki iki handler).

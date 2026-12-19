@@ -1,7 +1,7 @@
 /**
  * Bütün sayfalarda aynı üst menü (root.tsx'te, Outlet'in üstünde).
  *
- * Düzen lookfor'un sitesindeki gibi: solda logo, ortada hap şeklinde bir kutuda linkler,
+ * Düzen: solda logo, ortada hap şeklinde bir kutuda linkler,
  * sağda "Code" ve siyah "Try a scenario". Aktif linkin arkasındaki koyu dolgu sayfa
  * değişince yeni linke kayar (ölçüm tarayıcıda; ölçülene kadar aktif link kendi dolgusunu
  * taşır, yani JS olmadan da doğru görünür). Kaydırınca altta ince çizgi ve buzlu zemin.
